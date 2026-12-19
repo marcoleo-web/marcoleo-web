@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Radar Delivery</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #151c28;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --ok: #10b981;
+      --border: #263144;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { font-size: 1.15rem; margin-top: 0; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: #38bdf8; }
+    .badge {
+      display: inline-block;
+      background: rgba(16,185,129,.15);
+      color: var(--ok);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <span class="badge">Última actualización: diciembre de 2026</span>
+      <h1>Política de Privacidad de Radar Delivery</h1>
+      <p>
+        <strong>Radar Delivery</strong> (paquete <code>com.aistudio.horapico.mxfd92.teblrl</code>)
+        es una aplicación para repartidores y comensales en México que estima demanda, tarifas
+        dinámicas, zonas calientes y ganancias proyectadas en Uber Eats, Rappi y DiDi Food.
+      </p>
+      <p><strong>No vendemos ni compartimos tus datos personales con terceros para publicidad.</strong></p>
+    </div>
+
+    <div class="card">
+      <h2>1. Datos que recopilamos y para qué se usan</h2>
+      <ul>
+        <li><strong>Cuenta Google (Firebase Authentication):</strong> UID, nombre para mostrar y correo electrónico. Se usan para autenticar tu sesión y proteger tus registros por usuario.</li>
+        <li><strong>Datos sincronizados (Firebase Firestore):</strong> preferencias de ciudad/vehículo/meta diaria, turnos registrados en tu bitácora, promociones personalizadas, alertas en tiempo real y anuncios que decidas publicar.</li>
+        <li><strong>Ubicación en primer plano (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION):</strong> opcional y solo cuando la autorizas. Permite ubicar tu zona en México, consultar clima en vivo y mostrar zonas calientes o comercios cercanos. <em>No solicitamos ubicación en segundo plano.</em></li>
+        <li><strong>Micrófono (RECORD_AUDIO) y Asistente IA (Firebase AI Logic / Gemini):</strong> el micrófono solo se usa cuando presionas el botón de voz. Tus mensajes o transcripciones y un resumen del contexto de demanda/bitácora se procesan con Gemini vía Firebase AI Logic para responderte y ejecutar acciones dentro de la app.</li>
+        <li><strong>Notificaciones y tareas en segundo plano:</strong> usamos WorkManager, AlarmManager y <code>POST_NOTIFICATIONS</code> para avisos de horas pico y promociones si los mantienes activos.</li>
+        <li><strong>Apps instaladas (&lt;queries&gt;):</strong> únicamente consultamos si están instaladas las apps de Uber, Rappi y DiDi para ofrecer accesos directos. No recopilamos la lista completa de apps del dispositivo.</li>
+        <li><strong>Almacenamiento local:</strong> Room (SQLite) y DataStore guardan tu historial y preferencias en el dispositivo para respuesta rápida y uso sin conexión.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Proveedores y servicios de terceros</h2>
+      <ul>
+        <li>Google Firebase (Authentication, Cloud Firestore, App Check, Firebase AI Logic).</li>
+        <li>Servicios públicos de clima y geocodificación / búsqueda cercana utilizados al consultar clima en vivo y lugares cercanos.</li>
+      </ul>
+      <p>Todas las comunicaciones se realizan mediante conexiones cifradas (HTTPS/TLS).</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Seguridad, conservación y eliminación de datos</h2>
+      <p>
+        Tus datos en la nube están aislados por tu identificador de usuario (UID) mediante reglas de
+        seguridad de Firestore. Conservamos tus datos mientras mantengas tu cuenta activa.
+      </p>
+      <p>
+        Puedes eliminar tu cuenta y todos tus datos en cualquier momento desde la app o siguiendo las
+        instrucciones de nuestra página web de eliminación:
+        <a href="./delete-account.html">Eliminar cuenta y datos</a>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Contacto</h2>
+      <p>
+        Para solicitudes de privacidad, acceso o eliminación de datos, escribe a:
+        <strong><a href="mailto:Christianjesusfacundorodriguez@gmail.com">Christianjesusfacundorodriguez@gmail.com</a></strong>.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
