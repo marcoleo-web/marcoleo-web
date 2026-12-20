@@ -1,3 +1,0 @@
-/privacy          /privacy-policy.html   200
-/privacy-policy   /privacy-policy.html   200
-/delete-account   /delete-account.html   200
