@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidad — Radar Delivery</title>
+<link rel="canonical" href="https://gen-lang-client-0244694377.web.app/privacy" />
+<style>
+:root{--bg:#0b0f17;--card:#151c28;--text:#e2e8f0;--muted:#94a3b8;--accent:#f59e0b;--ok:#10b981;--border:#263144}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:780px;margin:0 auto;padding:32px 20px 64px}.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 24px;margin-bottom:16px}
+h1{margin-top:0;font-size:1.9rem}h2{font-size:1.15rem;margin-top:0;color:var(--accent)}p,li{color:var(--muted)}strong{color:var(--text)}a{color:#38bdf8}
+.badge{display:inline-block;background:rgba(16,185,129,.15);color:var(--ok);padding:4px 10px;border-radius:999px;font-size:.85rem;font-weight:600}
+</style></head><body><main>
+<div class="card"><span class="badge">Última actualización: diciembre de 2026</span>
+<h1>Política de Privacidad de Radar Delivery</h1>
+<p><strong>Radar Delivery</strong> (<code>com.aistudio.horapico.mxfd92.teblrl</code>) estima demanda, tarifas dinámicas, zonas calientes y ganancias proyectadas en Uber Eats, Rappi y DiDi Food.</p>
+<p><strong>No vendemos directamente tus datos personales.</strong> La app Android integra <strong>Google AdMob</strong> y la web principal utiliza <strong>Google AdSense</strong> para publicidad (ver sección 2).</p></div>
+<div class="card"><h2>1. Datos que recopilamos y para qué se usan</h2><ul>
+<li><strong>Cuenta Google (Firebase Authentication):</strong> UID, nombre y correo electrónico para autenticar y aislar tus datos.</li>
+<li><strong>Datos sincronizados (Firebase Firestore):</strong> preferencias, turnos, promociones, alertas en tiempo real, tokens de dispositivo (FCM) para notificaciones push y anuncios publicados.</li>
+<li><strong>Ubicación en primer plano:</strong> opcional, solo al autorizarla, para ciudad, clima y zonas cercanas. <em>No solicitamos ubicación en segundo plano.</em></li>
+<li><strong>Micrófono e IA (Firebase AI Logic / Gemini):</strong> solo al usar voz; procesa consultas y contexto de demanda/bitácora.</li>
+<li><strong>Notificaciones:</strong> WorkManager, AlarmManager, Firebase Cloud Messaging (FCM) y <code>POST_NOTIFICATIONS</code>.</li>
+<li><strong>Apps instaladas (&lt;queries&gt;):</strong> solo verifica Uber, Rappi y DiDi para accesos directos.</li>
+<li><strong>Almacenamiento local:</strong> Room (SQLite) y DataStore para historial y preferencias.</li></ul></div>
+<div class="card"><h2>2. Proveedores y servicios de terceros</h2><ul>
+<li>Google Firebase (Authentication, Firestore, App Check, AI Logic, Cloud Messaging y Analytics (Google Analytics)).</li>
+<li>Servicios públicos de clima y geocodificación / búsqueda cercana.</li>
+<li><strong>Google AdMob (app Android):</strong> puede recopilar el identificador de publicidad (AAID), diagnóstico y métricas para mostrar y medir anuncios. Puedes gestionarlo en los ajustes de Android.</li>
+<li><strong>Google AdSense (solo en la página web principal):</strong> Google y sus socios usan cookies para mostrar anuncios según visitas previas. Puedes desactivar la personalización en <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a> o ver <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Políticas de publicidad de Google</a>.</li></ul>
+<p>Todas las comunicaciones usan HTTPS/TLS. Las páginas legales (<code>/privacy</code> y <code>/delete-account</code>) no muestran anuncios.</p></div>
+<div class="card"><h2>3. Seguridad y eliminación</h2>
+<p>Tus datos en la nube están aislados por UID mediante reglas de Firestore. Puedes eliminar tu cuenta y todos tus datos en <a href="/delete-account">Eliminar cuenta y datos</a>.</p></div>
+<div class="card"><h2>4. Contacto</h2>
+<p>Privacidad y eliminación de datos: <strong><a href="mailto:deathkross@outlook.com">deathkross@outlook.com</a></strong>.</p></div>
+</main></body></html>
